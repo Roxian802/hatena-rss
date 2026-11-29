@@ -4,7 +4,7 @@
     <title>はてなブックマーク - 人気エントリー - 総合</title>
     <link>https://b.hatena.ne.jp/hotentry/all</link>
     <description>最近の人気エントリー</description>
-    <lastBuildDate>Sun, 29 Nov 2026 15:33:09 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 16:33:09 +0000</lastBuildDate>
     <item>
       <title>釣りなし煽りなしの、50歳超えた独身のリアル</title>
       <link>https://anond.hatelabo.jp/20261129110721</link>
@@ -24,6 +24,13 @@
       <link>https://www.watch.impress.co.jp/docs/topic/2158618.html</link>
       <pubDate>Sun, 29 Nov 2026 02:00:25 +0000</pubDate>
       <comments>https://b.hatena.ne.jp/entry/s/www.watch.impress.co.jp/docs/topic/2158618.html</comments>
+    </item>
+    <item>
+      <title>光が遅すぎて困るという話、星間通信でのタイムラグがわかりやすいが、半導体周りでも課題になる。 今主流のPC用CPUの周波数が5GHz、計算の間隔が0.2ナノ秒。この間に光は6cmしか進めないため、計算結果を置いておくメモリはこの空間内にないといけない。物理的に。→「そりゃそうだわ、深く考えてなかったけど」</title>
+      <link>https://posfie.com/@kalofollow/p/A3KLKTQ</link>
+      <description>&lt;img src="https://s.tgstc.com/ogp3/0ede7615c274b6843af0004e4300991c-1200x630.jpeg" /&gt;&lt;br/&gt;aini@vrc @aini_vrc 光が遅すぎて困るという話、星間通信でのタイムラグがわかりやすいが、半導体周りでも課題になる。 今主流のPC用CPUの周波数が5GHz、計算の間隔が0.2ナノ秒。この間に光は6cmしか進めないため、計算結果を置いておくメモリはこの空間内にないといけない。物理的に。 2026-11-28 21:14:25 aini@vrc @a...</description>
+      <pubDate>Sun, 29 Nov 2026 03:42:03 +0000</pubDate>
+      <comments>https://b.hatena.ne.jp/entry/s/posfie.com/@kalofollow/p/A3KLKTQ</comments>
     </item>
     <item>
       <title>ルールを増やすな、検証を自動化しろ</title>
