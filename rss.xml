@@ -4,7 +4,7 @@
     <title>はてなブックマーク - 人気エントリー - 総合</title>
     <link>https://b.hatena.ne.jp/hotentry/all</link>
     <description>最近の人気エントリー</description>
-    <lastBuildDate>Sun, 29 Nov 2026 07:33:14 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 08:33:09 +0000</lastBuildDate>
     <item>
       <title>ルールを増やすな、検証を自動化しろ</title>
       <link>https://zenn.dev/karamage/articles/506ee10c5fdc59</link>
@@ -13,18 +13,18 @@
       <comments>https://b.hatena.ne.jp/entry/s/zenn.dev/karamage/articles/506ee10c5fdc59</comments>
     </item>
     <item>
-      <title>ウクライナの高校2年生、GPS不要のAIドローン自動操縦システムを開発。ゼレンスキー大統領が栄誉賞授与 | テクノエッジ TechnoEdge</title>
-      <link>https://www.techno-edge.net/article/2026/11/28/5843.html</link>
-      <description>&lt;img src="https://www.techno-edge.net/imgs/ogp_f/36047.jpg" /&gt;&lt;br/&gt;ガジェット全般、サイエンス、宇宙、音楽、モータースポーツetc... 電気・ネットワーク技術者。実績媒体Engadget日本版, Autoblog日本版, Forbes JAPAN他 ウクライナ中部・ポルタヴァに住む高校2年生の少年が、ドローンがGPSや遠隔操縦に頼らずに目的地まで飛行することを可能にするAI支援型自動操縦システムを開発した...</description>
-      <pubDate>Sat, 28 Nov 2026 14:00:11 +0000</pubDate>
-      <comments>https://b.hatena.ne.jp/entry/s/www.techno-edge.net/article/2026/11/28/5843.html</comments>
-    </item>
-    <item>
       <title>「引くに引けない状況では…」とヤバそうな事例に見える価格.comの全面刷新、「約960万行のレガシーシステム」を作り直す難しさが伝わってくる</title>
       <link>https://togetter.com/li/2776191</link>
       <description>&lt;img src="https://s.tgstc.com/ogp3/bee649a09cb93a4fa2ee734b392325e2-1200x630.jpeg" /&gt;&lt;br/&gt;価格.comのAI駆動による全面刷新の現在地と振り返り by tkyowa - Speaker Deck アーキテクチャカンファレンス2026の登壇資料です。 価格.comでは、約960万行のC#／Classic ASPで構築されたシステムを、AIを活用して全面刷新する「DODAIプロジェクト」を進めて… 64 users Speaker Deck kana&#x1f913;okamura @UIasOntology 話題...</description>
       <pubDate>Sat, 28 Nov 2026 18:11:00 +0000</pubDate>
       <comments>https://b.hatena.ne.jp/entry/s/togetter.com/li/2776191</comments>
+    </item>
+    <item>
+      <title>ウクライナの高校2年生、GPS不要のAIドローン自動操縦システムを開発。ゼレンスキー大統領が栄誉賞授与 | テクノエッジ TechnoEdge</title>
+      <link>https://www.techno-edge.net/article/2026/11/28/5843.html</link>
+      <description>&lt;img src="https://www.techno-edge.net/imgs/ogp_f/36047.jpg" /&gt;&lt;br/&gt;ガジェット全般、サイエンス、宇宙、音楽、モータースポーツetc... 電気・ネットワーク技術者。実績媒体Engadget日本版, Autoblog日本版, Forbes JAPAN他 ウクライナ中部・ポルタヴァに住む高校2年生の少年が、ドローンがGPSや遠隔操縦に頼らずに目的地まで飛行することを可能にするAI支援型自動操縦システムを開発した...</description>
+      <pubDate>Sat, 28 Nov 2026 14:00:11 +0000</pubDate>
+      <comments>https://b.hatena.ne.jp/entry/s/www.techno-edge.net/article/2026/11/28/5843.html</comments>
     </item>
   </channel>
 </rss>
