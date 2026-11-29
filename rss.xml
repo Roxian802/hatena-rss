@@ -4,7 +4,7 @@
     <title>はてなブックマーク - 人気エントリー - 総合</title>
     <link>https://b.hatena.ne.jp/hotentry/all</link>
     <description>最近の人気エントリー</description>
-    <lastBuildDate>Sun, 29 Nov 2026 04:33:09 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 05:33:09 +0000</lastBuildDate>
     <item>
       <title>ウクライナの高校2年生、GPS不要のAIドローン自動操縦システムを開発。ゼレンスキー大統領が栄誉賞授与 | テクノエッジ TechnoEdge</title>
       <link>https://www.techno-edge.net/article/2026/11/28/5843.html</link>
@@ -18,13 +18,6 @@
       <description>&lt;img src="https://s.tgstc.com/ogp3/bee649a09cb93a4fa2ee734b392325e2-1200x630.jpeg" /&gt;&lt;br/&gt;価格.comのAI駆動による全面刷新の現在地と振り返り by tkyowa - Speaker Deck アーキテクチャカンファレンス2026の登壇資料です。 価格.comでは、約960万行のC#／Classic ASPで構築されたシステムを、AIを活用して全面刷新する「DODAIプロジェクト」を進めて… 64 users Speaker Deck kana&#x1f913;okamura @UIasOntology 話題...</description>
       <pubDate>Sat, 28 Nov 2026 18:11:00 +0000</pubDate>
       <comments>https://b.hatena.ne.jp/entry/s/togetter.com/li/2776191</comments>
-    </item>
-    <item>
-      <title>人類はまだWin+Shift+Tで画像に表示された文字をOCRでコピー出来ることを知らない…ただしMicrosoft PowerToysを入れる必要がある</title>
-      <link>https://togetter.com/li/2776106</link>
-      <description>&lt;img src="https://s.tgstc.com/ogp3/894a6f3d646bc55de4076f5ad1c00749-1200x630.jpeg" /&gt;&lt;br/&gt;なゆえんじん @nayuengin 人類はまだ、「 Windowsキー + Shift + T 」で、本来文字としてコピーできないはずの画像をOCRで無理やり文字列としてコピーして使用できるという事実を意外と知らない 2026-11-28 12:00:03 なゆえんじん @nayuengin 補足：これはPowerToys（Microsoft公式の無料ツール）のText Extractorの機能...</description>
-      <pubDate>Sat, 28 Nov 2026 12:07:43 +0000</pubDate>
-      <comments>https://b.hatena.ne.jp/entry/s/togetter.com/li/2776106</comments>
     </item>
   </channel>
 </rss>
