@@ -4,7 +4,7 @@
     <title>はてなブックマーク - 人気エントリー - 総合</title>
     <link>https://b.hatena.ne.jp/hotentry/all</link>
     <description>最近の人気エントリー</description>
-    <lastBuildDate>Sat, 05 Dec 2026 14:33:12 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 15:33:09 +0000</lastBuildDate>
     <item>
       <title>読み終えた瞬間に「生涯これを超える作品にはもう出会えないかもしれない」と思った本はありますか？そんな1冊を教えてください</title>
       <link>https://togetter.com/li/2777599</link>
@@ -20,18 +20,18 @@
       <comments>https://b.hatena.ne.jp/entry/s/anond.hatelabo.jp/20261204230314</comments>
     </item>
     <item>
-      <title>遊んだゲームで年齢がバレる！？</title>
-      <link>https://gamerbio.me/age-quiz</link>
-      <description>&lt;img src="https://gamerbio.me/ogp-age-quiz.jpg?v=2" /&gt;&lt;br/&gt;遊び方 ゲームが9本ずつ並びます。遊んだことのあるものを押してください。遊んでいないものは、押さずにそのまま「次へ」で進みます。選んだゲームに合わせて、次に並ぶゲームが変わります。全部で10画面です。最後に「ゲーム年齢」が出ます。実年齢を教えると、次の人がもっと当たるようになります。 ※遊びの年齢当て...</description>
-      <pubDate>Fri, 04 Dec 2026 20:48:48 +0000</pubDate>
-      <comments>https://b.hatena.ne.jp/entry/s/gamerbio.me/age-quiz</comments>
-    </item>
-    <item>
       <title>企業のサイバー対応業務、残業上限規制の例外に　政府が指針検討 - 日本経済新聞</title>
       <link>https://www.nikkei.com/article/DGXZQOUA028RC0S6A201C2000000/</link>
       <description>&lt;img src="https://article-image-ix.nikkei.com/https%3A%2F%2Fimgix-proxy.n8s.jp%2FDSXZQO3985623005122026000000-1.jpg?auto=compress&amp;amp;bg=FFFF&amp;amp;crop=focalpoint&amp;amp;fit=crop&amp;amp;fm=jpg&amp;amp;h=630&amp;amp;w=1200&amp;amp;s=7824c20b92e873a95c6c35a64cc6d61e" /&gt;&lt;br/&gt;政府は相次ぐサイバー攻撃を受け、エンジニアらに労働基準法が認める時間外・休日労働の例外規定を適用する調整に入った。攻撃の調査・分析や脆弱性対策といった業務にあたる際、法定労働時間を超えて働けるようにする。国家サイバー統括室（NCO）が厚生労働省などと連携して運用指針の検討を進める。指針にサイバー対応...</description>
       <pubDate>Sat, 05 Dec 2026 07:34:02 +0000</pubDate>
       <comments>https://b.hatena.ne.jp/entry/s/www.nikkei.com/article/DGXZQOUA028RC0S6A201C2000000/</comments>
+    </item>
+    <item>
+      <title>遊んだゲームで年齢がバレる！？</title>
+      <link>https://gamerbio.me/age-quiz</link>
+      <description>&lt;img src="https://gamerbio.me/ogp-age-quiz.jpg?v=2" /&gt;&lt;br/&gt;遊び方 ゲームが9本ずつ並びます。遊んだことのあるものを押してください。遊んでいないものは、押さずにそのまま「次へ」で進みます。選んだゲームに合わせて、次に並ぶゲームが変わります。全部で10画面です。最後に「ゲーム年齢」が出ます。実年齢を教えると、次の人がもっと当たるようになります。 ※遊びの年齢当て...</description>
+      <pubDate>Fri, 04 Dec 2026 20:48:48 +0000</pubDate>
+      <comments>https://b.hatena.ne.jp/entry/s/gamerbio.me/age-quiz</comments>
     </item>
     <item>
       <title>戦後日本の最大の失敗は、地方都市をきちんと作らなかったことじゃないだろうか。東京に一極集中させすぎず、50万〜70万人くらいの地方都市をもっと分散させて作っておけば、ここまで地方の疲弊は生まなかった。日本海側なんてひどいものですよ。→「戦後復興のシンボルとしての『東京』五輪が、実は超長期的なビジョンの欠落による成功だったのかも知れない」</title>
@@ -48,13 +48,6 @@
       <comments>https://b.hatena.ne.jp/entry/s/posfie.com/@mumimushunyu/p/M4Wbg87</comments>
     </item>
     <item>
-      <title>コーディングエージェントのハーネスは自作せよ（このように）</title>
-      <link>https://zenn.dev/finatext/articles/5f8e8dc8a4bc41</link>
-      <description>&lt;img src="https://res.cloudinary.com/zenn/image/upload/s--2ZovuoAI--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E3%2582%25B3%25E3%2583%25BC%25E3%2583%2587%25E3%2582%25A3%25E3%2583%25B3%25E3%2582%25B0%25E3%2582%25A8%25E3%2583%25BC%25E3%2582%25B8%25E3%2582%25A7%25E3%2583%25B3%25E3%2583%2588%25E3%2581%25AE%25E3%2583%258F%25E3%2583%25BC%25E3%2583%258D%25E3%2582%25B9%25E3%2581%25AF%25E8%2587%25AA%25E4%25BD%259C%25E3%2581%259B%25E3%2582%2588%25EF%25BC%2588%25E3%2581%2593%25E3%2581%25AE%25E3%2582%2588%25E3%2581%2586%25E3%2581%25AB%25EF%25BC%2589%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_34:%25E9%259A%2585%25E7%2594%25B0%2520%25E6%2595%25A6%2Cx_220%2Cy_108/bo_3px_solid_rgb:d6e3ed%2Cg_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyL2NjOTE1NmJhMjEuanBlZw==%2Cr_20%2Cw_90%2Cx_92%2Cy_102/g_south_west%2Ch_34%2Cl_default:og-publication-pro-mark-xcosax%2Cw_34%2Cx_217%2Cy_158/co_rgb:6e7b85%2Cg_south_west%2Cl_text:notosansjp-medium.otf_30:Finatext%2520Tech%2520Blog%2Cx_255%2Cy_160/bo_4px_solid_white%2Cg_south_west%2Ch_50%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyL2M3NTNhOGJlZDkuanBlZw==%2Cr_max%2Cw_50%2Cx_139%2Cy_84/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE" /&gt;&lt;br/&gt;導入 ナウキャストCTOの隅田です。 コーディングエージェント周りで面白いトピックが社内にたくさんあり、何とか時間を確保して発信していかねばと思っています。いいね&amp;ブクマしてもらえると私が発信に時間を使う理由がちゃんと出来るので、面白いと思って頂ければ是非お願いします！ 余談ですが、テックブログの執筆ス...</description>
-      <pubDate>Fri, 04 Dec 2026 13:28:14 +0000</pubDate>
-      <comments>https://b.hatena.ne.jp/entry/s/zenn.dev/finatext/articles/5f8e8dc8a4bc41</comments>
-    </item>
-    <item>
       <title>そろそろ Active Directory は終わりにしようか - Qiita</title>
       <link>https://qiita.com/murasamelabo/items/df5879377310054004a7</link>
       <description>&lt;img src="https://qiita-user-contents.imgix.net/https%3A%2F%2Fqiita-user-contents.imgix.net%2Fhttps%253A%252F%252Fcdn.qiita.com%252Fassets%252Fpublic%252Fadvent-calendar-ogp-background-7940cd1c8db80a7ec40711d90f43539e.jpg%3Fixlib%3Drb-4.1.1%26w%3D1200%26blend64%3DaHR0cHM6Ly9xaWl0YS11c2VyLXByb2ZpbGUtaW1hZ2VzLmltZ2l4Lm5ldC9odHRwcyUzQSUyRiUyRmF2YXRhcnMxLmdpdGh1YnVzZXJjb250ZW50LmNvbSUyRnUlMkYzNTM4ODA3OCUzRnYlM0Q0P2l4bGliPXJiLTQuMS4xJmFyPTElM0ExJmZpdD1jcm9wJm1hc2s9ZWxsaXBzZSZiZz1GRkZGRkYmZm09cG5nMzImcz1hYmNkODM1OTQ4ZmM0YzdmZGNlNDEwODFjNTg0Y2QwYg%26blend-x%3D120%26blend-y%3D467%26blend-w%3D82%26blend-h%3D82%26blend-mode%3Dnormal%26s%3D5482d45acab938949836a5159e1fb65f?ixlib=rb-4.1.1&amp;amp;w=1200&amp;amp;fm=jpg&amp;amp;mark64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTk2MCZoPTMyNCZ0eHQ9JUUzJTgxJTlEJUUzJTgyJThEJUUzJTgxJTlEJUUzJTgyJThEJTIwQWN0aXZlJTIwRGlyZWN0b3J5JTIwJUUzJTgxJUFGJUU3JUI1JTgyJUUzJTgyJThGJUUzJTgyJThBJUUzJTgxJUFCJUUzJTgxJTk3JUUzJTgyJTg4JUUzJTgxJTg2JUUzJTgxJThCJnR4dC1hbGlnbj1sZWZ0JTJDdG9wJnR4dC1jb2xvcj0lMjMzQTNDM0MmdHh0LWZvbnQ9SGlyYWdpbm8lMjBTYW5zJTIwVzYmdHh0LXNpemU9NTYmdHh0LXBhZD0wJnM9Y2E0YzE3YjNlNzM0Yzc1NmY3OTEzMzI3NTkwYzgxYjg&amp;amp;mark-x=120&amp;amp;mark-y=112&amp;amp;blend64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTgzOCZoPTU4JnR4dD0lNDBtdXJhc2FtZWxhYm8mdHh0LWNvbG9yPSUyMzNBM0MzQyZ0eHQtZm9udD1IaXJhZ2lubyUyMFNhbnMlMjBXNiZ0eHQtc2l6ZT0zNiZ0eHQtcGFkPTAmcz01NWU2OGQ0OTUxODRjYzRiYTIyNTNkMWNjYTg3ZTM5Zg&amp;amp;blend-x=242&amp;amp;blend-y=480&amp;amp;blend-w=838&amp;amp;blend-h=46&amp;amp;blend-fit=crop&amp;amp;blend-crop=left%2Cbottom&amp;amp;blend-mode=normal&amp;amp;s=3b6758fc0ab23b9051421416d88b8860" /&gt;&lt;br/&gt;※こんなタイトルを付けましたが、オンプレミス Active Directory を終息して、Entra ID に移行しよう、という記事ではありません。 TL;DR Active Directory の各概念について、概要、詳細、実機での動きまでを説明するドキュメント「How the Active Directory works 2026」を、GitHub で公開しました。 リポジトリ：http...</description>
@@ -62,11 +55,11 @@
       <comments>https://b.hatena.ne.jp/entry/s/qiita.com/murasamelabo/items/df5879377310054004a7</comments>
     </item>
     <item>
-      <title>ホームドアではなく犯人が悪いのは間違いないが京アニ事件のときはガソリンの購入量規制の法律つくったじゃｎ</title>
-      <link>https://anond.hatelabo.jp/20261204213929</link>
-      <description>&lt;img src="https://anond.hatelabo.jp/assets/images/og-image-1500.gif" /&gt;&lt;br/&gt;ガソリンがなければ青葉がせいぜいがトンカチで誰かを殴る程度のしょぼい事件しか出来なかっただろうことと同様に 今回の事件もホームドアが設置されてたら容疑者が突き落とそうと頑張ってる最中に周囲の客によって女性から引き剥がされていた ホームドアがあればずっと小さな扱いの事件で死人は出なかったはず</description>
-      <pubDate>Fri, 04 Dec 2026 12:41:29 +0000</pubDate>
-      <comments>https://b.hatena.ne.jp/entry/s/anond.hatelabo.jp/20261204213929</comments>
+      <title>コーディングエージェントのハーネスは自作せよ（このように）</title>
+      <link>https://zenn.dev/finatext/articles/5f8e8dc8a4bc41</link>
+      <description>&lt;img src="https://res.cloudinary.com/zenn/image/upload/s--2ZovuoAI--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E3%2582%25B3%25E3%2583%25BC%25E3%2583%2587%25E3%2582%25A3%25E3%2583%25B3%25E3%2582%25B0%25E3%2582%25A8%25E3%2583%25BC%25E3%2582%25B8%25E3%2582%25A7%25E3%2583%25B3%25E3%2583%2588%25E3%2581%25AE%25E3%2583%258F%25E3%2583%25BC%25E3%2583%258D%25E3%2582%25B9%25E3%2581%25AF%25E8%2587%25AA%25E4%25BD%259C%25E3%2581%259B%25E3%2582%2588%25EF%25BC%2588%25E3%2581%2593%25E3%2581%25AE%25E3%2582%2588%25E3%2581%2586%25E3%2581%25AB%25EF%25BC%2589%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_34:%25E9%259A%2585%25E7%2594%25B0%2520%25E6%2595%25A6%2Cx_220%2Cy_108/bo_3px_solid_rgb:d6e3ed%2Cg_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyL2NjOTE1NmJhMjEuanBlZw==%2Cr_20%2Cw_90%2Cx_92%2Cy_102/g_south_west%2Ch_34%2Cl_default:og-publication-pro-mark-xcosax%2Cw_34%2Cx_217%2Cy_158/co_rgb:6e7b85%2Cg_south_west%2Cl_text:notosansjp-medium.otf_30:Finatext%2520Tech%2520Blog%2Cx_255%2Cy_160/bo_4px_solid_white%2Cg_south_west%2Ch_50%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyL2M3NTNhOGJlZDkuanBlZw==%2Cr_max%2Cw_50%2Cx_139%2Cy_84/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE" /&gt;&lt;br/&gt;導入 ナウキャストCTOの隅田です。 コーディングエージェント周りで面白いトピックが社内にたくさんあり、何とか時間を確保して発信していかねばと思っています。いいね&amp;ブクマしてもらえると私が発信に時間を使う理由がちゃんと出来るので、面白いと思って頂ければ是非お願いします！ 余談ですが、テックブログの執筆ス...</description>
+      <pubDate>Fri, 04 Dec 2026 13:28:14 +0000</pubDate>
+      <comments>https://b.hatena.ne.jp/entry/s/zenn.dev/finatext/articles/5f8e8dc8a4bc41</comments>
     </item>
   </channel>
 </rss>
