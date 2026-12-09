@@ -4,7 +4,7 @@
     <title>はてなブックマーク - 人気エントリー - 総合</title>
     <link>https://b.hatena.ne.jp/hotentry/all</link>
     <description>最近の人気エントリー</description>
-    <lastBuildDate>Wed, 09 Dec 2026 07:33:10 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 08:33:09 +0000</lastBuildDate>
     <item>
       <title>「無料にしても新規客が来ない」という演劇の集客難に、何度も集客に失敗してきたマジシャンが回答したら、有料レベルのマーケティング講座になっていた</title>
       <link>https://togetter.com/li/2780519</link>
@@ -27,6 +27,13 @@
       <comments>https://b.hatena.ne.jp/entry/s/www.yomiuri.co.jp/national/incident/20261208-GYT1T00345/</comments>
     </item>
     <item>
+      <title>いつでも Gmail から脱出できるようにメールをバックアップしておく | IIJ Engineers Blog</title>
+      <link>https://eng-blog.iij.ad.jp/archives/38324</link>
+      <description>&lt;img src="https://eng-blog.iij.ad.jp/wp-content/uploads/2026/12/index.jpg" /&gt;&lt;br/&gt;imapsync の同期が開始されてから手元のメーラーで接続すると、Gmail のメールが降ってきているのを確認できます。 保存されているメールの数と容量次第ですが、初回同期はかなり時間が掛かります。20 万通、5 GB くらいで 3 日掛かりました。 2 回目以降は差分のみが同期されますので、比較的短時間で終わります。 (8) ...</description>
+      <pubDate>Tue, 08 Dec 2026 07:05:10 +0000</pubDate>
+      <comments>https://b.hatena.ne.jp/entry/s/eng-blog.iij.ad.jp/archives/38324</comments>
+    </item>
+    <item>
       <title>最近私が知ったMicrosoft Copilotで認知負荷を減らす方法を君たちはまだ知らない - Qiita</title>
       <link>https://qiita.com/yuyanz/items/c6b957ed738457b2057e</link>
       <description>&lt;img src="https://qiita-user-contents.imgix.net/https%3A%2F%2Fqiita-user-contents.imgix.net%2Fhttps%253A%252F%252Fcdn.qiita.com%252Fassets%252Fpublic%252Fadvent-calendar-ogp-background-7940cd1c8db80a7ec40711d90f43539e.jpg%3Fixlib%3Drb-4.1.1%26w%3D1200%26blend64%3DaHR0cHM6Ly9xaWl0YS11c2VyLXByb2ZpbGUtaW1hZ2VzLmltZ2l4Lm5ldC9odHRwcyUzQSUyRiUyRnFpaXRhLWltYWdlLXN0b3JlLnMzLmFwLW5vcnRoZWFzdC0xLmFtYXpvbmF3cy5jb20lMkYwJTJGMjQ4MzI3JTJGcHJvZmlsZS1pbWFnZXMlMkYxNzc1MDQxMzg1P2l4bGliPXJiLTQuMS4xJmFyPTElM0ExJmZpdD1jcm9wJm1hc2s9ZWxsaXBzZSZiZz1GRkZGRkYmZm09cG5nMzImcz1iZjUzNjEyOTJmNWM1ODdlZjAwZWFmZDQ4OTcxNTIxMQ%26blend-x%3D120%26blend-y%3D467%26blend-w%3D82%26blend-h%3D82%26blend-mode%3Dnormal%26s%3D51cf654da9a5c67db1ef8ac8f3c97c20?ixlib=rb-4.1.1&amp;amp;w=1200&amp;amp;fm=jpg&amp;amp;mark64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTk2MCZoPTMyNCZ0eHQ9JUU2JTlDJTgwJUU4JUJGJTkxJUU3JUE3JTgxJUUzJTgxJThDJUU3JTlGJUE1JUUzJTgxJUEzJUUzJTgxJTlGTWljcm9zb2Z0JTIwQ29waWxvdCVFMyU4MSVBNyVFOCVBQSU4RCVFNyU5RiVBNSVFOCVCMiVBMCVFOCU4RCVCNyVFMyU4MiU5MiVFNiVCOCU5QiVFMyU4MiU4OSVFMyU4MSU5OSVFNiU5NiVCOSVFNiVCMyU5NSVFMyU4MiU5MiVFNSU5MCU5QiVFMyU4MSU5RiVFMyU4MSVBMSVFMyU4MSVBRiVFMyU4MSVCRSVFMyU4MSVBMCVFNyU5RiVBNSVFMyU4MiU4OSVFMyU4MSVBQSVFMyU4MSU4NCZ0eHQtYWxpZ249bGVmdCUyQ3RvcCZ0eHQtY29sb3I9JTIzM0EzQzNDJnR4dC1mb250PUhpcmFnaW5vJTIwU2FucyUyMFc2JnR4dC1zaXplPTU2JnR4dC1wYWQ9MCZzPWZlNGJmOTYzMTJmMTA0OTI4NzZjNzY4YTI4YTY3MTI4&amp;amp;mark-x=120&amp;amp;mark-y=112&amp;amp;blend64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTgzOCZoPTU4JnR4dD0lNDB5dXlhbnomdHh0LWNvbG9yPSUyMzNBM0MzQyZ0eHQtZm9udD1IaXJhZ2lubyUyMFNhbnMlMjBXNiZ0eHQtc2l6ZT0zNiZ0eHQtcGFkPTAmcz1hMTA0NjgwZDg2YzBjY2ZmZjY2MjY3MTQ5ZDE1NjZiMg&amp;amp;blend-x=242&amp;amp;blend-y=480&amp;amp;blend-w=838&amp;amp;blend-h=46&amp;amp;blend-fit=crop&amp;amp;blend-crop=left%2Cbottom&amp;amp;blend-mode=normal&amp;amp;s=104538c3fc63bccac809e94f3aac934a" /&gt;&lt;br/&gt;はじめに 長いチャット、読みづらいですよね。 そんなとき、どうしていますか？ 先日、Microsoft Copilotに回答をHTMLにしてもらって、見やすくする方法を紹介しました。 Microsoft Copilot が作るHTMLに、ちょっとした工夫を加えてみることにハマっている件 これはこれでいいんですよね。 情報が整理されるので、読むと...</description>
@@ -34,11 +41,25 @@
       <comments>https://b.hatena.ne.jp/entry/s/qiita.com/yuyanz/items/c6b957ed738457b2057e</comments>
     </item>
     <item>
+      <title>「こんな納得できるランキングになるとは」NHK『あさイチ』で発表された「視聴者が決めた！少女漫画ベスト30」結果がこちら</title>
+      <link>https://togetter.com/li/2780527</link>
+      <description>&lt;img src="https://s.tgstc.com/ogp3/1b7f583ba1a59d4bdd6d9bde9949f2a6-1200x630.jpeg" /&gt;&lt;br/&gt;NHK PR @NHK_PR 少女漫画のレジェンド3人が #あさイチ に集結&#x1f339; 『ポーの一族』 萩尾望都さん 『日出処の天子』 山岸凉子さん 『はいからさんが通る』 大和和紀さん 名作の創作秘話を作者ご本人が語ります❗️ 「視聴者が決めた！少女漫画ベスト30」も &#x1f4fa;9(水)午前8:15 [総合] web.nhk/tv/an/asaichi/… pic.x.com/4JhW0WKh...</description>
+      <pubDate>Wed, 09 Dec 2026 01:22:19 +0000</pubDate>
+      <comments>https://b.hatena.ne.jp/entry/s/togetter.com/li/2780527</comments>
+    </item>
+    <item>
       <title>自分のエージェントは，自分で作ってほしい．｜落合陽一</title>
       <link>https://note.com/ochyai/n/n6dbd84e7de99</link>
       <description>&lt;img src="https://assets.st-note.com/production/uploads/images/346702919/rectangle_large_type_2_58faea7d2b3a7f3c43fe8668b1ee3100.jpeg?fit=bounds&amp;amp;quality=85&amp;amp;width=1280" /&gt;&lt;br/&gt;落合陽一です．今日は，心から思っていることを一つだけ書く．みんなに，自分のエージェントを自分で作ってほしい． 先に書いておく．作り方は，落合陽一塾で一緒にやっている．毎月の宿題があって，オフ会で作った物を見せ合う．会場とオンラインの両方でやっている．この note は，その入口のつもりで書く． 落合陽一...</description>
       <pubDate>Tue, 08 Dec 2026 14:22:25 +0000</pubDate>
       <comments>https://b.hatena.ne.jp/entry/s/note.com/ochyai/n/n6dbd84e7de99</comments>
+    </item>
+    <item>
+      <title>「INMU KING」を踊る小学生がテレビで放送されてしまい、TVer配信で差し替えに→ついにアベプラが取り上げ、「淫夢」についてXで議論に発展する</title>
+      <link>https://togetter.com/li/2780458</link>
+      <description>&lt;img src="https://s.tgstc.com/ogp3/01d4dff2172e87768eb3b7a6c449e49c-1200x630.jpeg" /&gt;&lt;br/&gt;やじゅまん @yjmnsub3 街中でINMU KINGを踊る小学生男子たちに遭遇し、X上にあるこの手のポストが嘘松ではないという事実を突きつけられた 2026-11-02 12:50:13 池っち店長 @ikettitencho 『INMU KING（インムキング）』がテレビで扱われたことについて、僕が非難しているのはテレビ番組です。 子供が不謹慎なものに惹か...</description>
+      <pubDate>Tue, 08 Dec 2026 19:59:00 +0000</pubDate>
+      <comments>https://b.hatena.ne.jp/entry/s/togetter.com/li/2780458</comments>
     </item>
     <item>
       <title>日本は英語が通じない国というのが常識？→なんと欧米のガイドブックには「日本はほとんどの人が9年間英語を学んでいるため英語は普通に通じる」と書かれているらしい</title>
