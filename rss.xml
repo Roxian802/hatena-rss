@@ -4,20 +4,20 @@
     <title>はてなブックマーク - 人気エントリー - 総合</title>
     <link>https://b.hatena.ne.jp/hotentry/all</link>
     <description>最近の人気エントリー</description>
-    <lastBuildDate>Fri, 11 Dec 2026 20:33:11 +0000</lastBuildDate>
-    <item>
-      <title>「はてなブログ」の脆弱性を悪用した不正アクセスによる、当社サービスにおける情報漏えいおよびアカウントの不正利用に関するお詫びとご報告 - はてなの告知</title>
-      <link>https://hatena-announce.hatenastaff.com/entry/2026/12/11/163000</link>
-      <description>&lt;img src="https://ogimage.blog.st-hatena.com/26006613547248301/14729835035353331698/1796974200" /&gt;&lt;br/&gt;当社が運営する「はてなブログ」の一部機能（外部URLの内容を取得する機能）に脆弱性があり、これを悪用した第三者からの不正アクセスにより、ユーザーの皆さまのログイン状態を保つための情報などが読み取られ、一部のアカウントが不正に利用されたことが判明しました。 また、この脆弱性を起点に、一部（128名）のユー...</description>
-      <pubDate>Fri, 11 Dec 2026 07:37:23 +0000</pubDate>
-      <comments>https://b.hatena.ne.jp/entry/s/hatena-announce.hatenastaff.com/entry/2026/12/11/163000</comments>
-    </item>
+    <lastBuildDate>Fri, 11 Dec 2026 21:33:09 +0000</lastBuildDate>
     <item>
       <title>小池都知事、会見途中で退席　馬喰町駅事件巡る発言への質問受け | 毎日新聞</title>
       <link>https://mainichi.jp/articles/20261211/k00/00m/310/271000c</link>
       <description>&lt;img src="https://cdn.mainichi.jp/vol1/2026/12/11/20261211k0000m310275000p/0c10.jpg?1" /&gt;&lt;br/&gt;JR馬喰町駅（東京都中央区）でホームから突き落とされた女性が死亡した事件について、小池百合子知事は11日の定例記者会見で「（議論を）ホームドア（の設置）に持っていくのは認知戦、すり替えだ」と改めて主張した。一方、「『かの国』では朝から晩まで抗日映画をやっている」と4日の会見で言及した理由を記者から繰り...</description>
       <pubDate>Fri, 11 Dec 2026 10:41:51 +0000</pubDate>
       <comments>https://b.hatena.ne.jp/entry/s/mainichi.jp/articles/20261211/k00/00m/310/271000c</comments>
+    </item>
+    <item>
+      <title>「はてなブログ」の脆弱性を悪用した不正アクセスによる、当社サービスにおける情報漏えいおよびアカウントの不正利用に関するお詫びとご報告 - はてなの告知</title>
+      <link>https://hatena-announce.hatenastaff.com/entry/2026/12/11/163000</link>
+      <description>&lt;img src="https://ogimage.blog.st-hatena.com/26006613547248301/14729835035353331698/1796974200" /&gt;&lt;br/&gt;当社が運営する「はてなブログ」の一部機能（外部URLの内容を取得する機能）に脆弱性があり、これを悪用した第三者からの不正アクセスにより、ユーザーの皆さまのログイン状態を保つための情報などが読み取られ、一部のアカウントが不正に利用されたことが判明しました。 また、この脆弱性を起点に、一部（128名）のユー...</description>
+      <pubDate>Fri, 11 Dec 2026 07:37:23 +0000</pubDate>
+      <comments>https://b.hatena.ne.jp/entry/s/hatena-announce.hatenastaff.com/entry/2026/12/11/163000</comments>
     </item>
     <item>
       <title>講談社「マガジン」などの懸賞、大量の未発送公表　補償額は億単位か：朝日新聞</title>
