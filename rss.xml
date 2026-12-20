@@ -4,7 +4,14 @@
     <title>はてなブックマーク - 人気エントリー - 総合</title>
     <link>https://b.hatena.ne.jp/hotentry/all</link>
     <description>最近の人気エントリー</description>
-    <lastBuildDate>Sun, 20 Dec 2026 06:33:09 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 07:33:09 +0000</lastBuildDate>
+    <item>
+      <title>チームみらい、なんかちげぇんだよね。「賢い」人たちの限界っつーか。博士課程の人ならわかると思う - 曇りなき眼で見定めブログ</title>
+      <link>https://cut-elimination.hatenablog.com/entry/2026/12/19/172800</link>
+      <description>&lt;img src="https://ogimage.blog.st-hatena.com/26006613658529188/14729835035357407166/1797671386" /&gt;&lt;br/&gt;法律をLeanで検証するという動きがあり、チームみらいの人たちがそれに乗っかってなんかやっていた。 アメリカの法令をLeanで形式化し検証する実験を見たので手元で日本の法令でもとりあえずやってみた。 まだ精査前ですが、いくつか参照関係においてのバグは今の法令にもありそうでした https://t.co/6t5rMndaOv pic.tw...</description>
+      <pubDate>Sat, 19 Dec 2026 13:18:29 +0000</pubDate>
+      <comments>https://b.hatena.ne.jp/entry/s/cut-elimination.hatenablog.com/entry/2026/12/19/172800</comments>
+    </item>
     <item>
       <title>三井住友銀行アプリ、更新したら定期まで解約され数百万円被害との報告。 - すまほん!!</title>
       <link>https://smhn.info/202612-smbc-app-unauthorized-transfer-ios16-iphone</link>
@@ -15,9 +22,16 @@
     <item>
       <title>「いかにもAI漫画」から脱却する。ChatGPT（Codex）と会話するだけで漫画がまるごと作れる制作キットと完全ガイド｜てけてけ</title>
       <link>https://note.com/fresh_kiwi2408/n/nb4332c4e27f4</link>
-      <description>&lt;img src="https://assets.st-note.com/production/uploads/images/352009521/rectangle_large_type_2_559203094329246dbc8611bc4b30633d.png?fit=bounds&amp;amp;quality=85&amp;amp;width=1280" /&gt;&lt;br/&gt;どうやって作るのか「難しいツールをいくつも組み合わせるのかな？」と思うかもしれませんが、意識して使うのは Codex（ChatGPT）のデスクトップアプリ1つだけです。 通常、何の工夫もなく普段の ChatGPT へ「こういう漫画を描いて」とそのまま頼むと、記事の冒頭でお見せした左側のように、一目で AI と分かる絵やバラ...</description>
+      <description>&lt;img src="https://assets.st-note.com/production/uploads/images/352638260/rectangle_large_type_2_fedcdc5062a91201b96364473bdfff0e.png?fit=bounds&amp;amp;quality=85&amp;amp;width=1280" /&gt;&lt;br/&gt;どうやって作るのか「難しいツールをいくつも組み合わせるのかな？」と思うかもしれませんが、意識して使うのは Codex（ChatGPT）のデスクトップアプリ1つだけです。 通常、何の工夫もなく普段の ChatGPT へ「こういう漫画を描いて」とそのまま頼むと、記事の冒頭でお見せした左側のように、一目で AI と分かる絵やバラ...</description>
       <pubDate>Sat, 19 Dec 2026 18:32:53 +0000</pubDate>
       <comments>https://b.hatena.ne.jp/entry/s/note.com/fresh_kiwi2408/n/nb4332c4e27f4</comments>
+    </item>
+    <item>
+      <title>【リベラル派・左派が弱体化した原因は、市民の側にある】｜小峰ひずみ</title>
+      <link>https://note.com/political_clinic/n/n1b7ddab6ba86</link>
+      <description>&lt;img src="https://d2l930y2yx77uc.cloudfront.net/production/social_images/5da9a3f36e09bb8b76db3447978aa26ee824db18.png" /&gt;&lt;br/&gt;最近、リベラル派や左派の体たらくが問題になっています。しかし、その問題をリベラル・左派に帰することができるでしょうか？ 私はできない、と思っています。 そもそも、政治運動の停滞や社会の悪化を一部の政治家や運動家に帰することはできません。たとえ、その政治家が山本太郎のような左派の希望となる人物だろう...</description>
+      <pubDate>Sat, 19 Dec 2026 03:00:01 +0000</pubDate>
+      <comments>https://b.hatena.ne.jp/entry/s/note.com/political_clinic/n/n1b7ddab6ba86</comments>
     </item>
   </channel>
 </rss>
