@@ -4,7 +4,21 @@
     <title>はてなブックマーク - 人気エントリー - 総合</title>
     <link>https://b.hatena.ne.jp/hotentry/all</link>
     <description>最近の人気エントリー</description>
-    <lastBuildDate>Fri, 25 Dec 2026 00:33:09 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 01:33:09 +0000</lastBuildDate>
+    <item>
+      <title>いつも思うんだけど、日本と大して変わらん経済力で、我々より高い給料と休みの多い生活で、欧州なんで経済回ってるんやろなあ→「税金を庶民よりも金持ちから多く取り、それを大企業に回すよりも国民に還元してるからでしょう」</title>
+      <link>https://posfie.com/@mumimushunyu/p/Mc37JhQ</link>
+      <description>&lt;img src="https://s.tgstc.com/ogp3/b522c32585bf37aab4e5d0450c71b92a-1200x630.jpeg" /&gt;&lt;br/&gt;幕張シュッセ @Adelgard24grad イギリス、オランダ→金融を早期に掌握した先行者利益と恩恵 フランス→旧植民地から搾取し続けてる 北欧→資源 ドイツ、ベルギー、チェコ→製造業で発展。「安い生産国」が近くにないのが日本との違い スイス→スイスだから アイルランド→外資誘致 イタリア、スペイン、ポルトガル→回ってない ...</description>
+      <pubDate>Thu, 24 Dec 2026 05:03:22 +0000</pubDate>
+      <comments>https://b.hatena.ne.jp/entry/s/posfie.com/@mumimushunyu/p/Mc37JhQ</comments>
+    </item>
+    <item>
+      <title>2026年末、AI コーディング環境の現在地</title>
+      <link>https://zenn.dev/route06/articles/ada3490bde22a4</link>
+      <description>&lt;img src="https://res.cloudinary.com/zenn/image/upload/s--I1k04RRt--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:2026%25E5%25B9%25B4%25E6%259C%25AB%25E3%2580%2581AI%2520%25E3%2582%25B3%25E3%2583%25BC%25E3%2583%2587%25E3%2582%25A3%25E3%2583%25B3%25E3%2582%25B0%25E7%2592%25B0%25E5%25A2%2583%25E3%2581%25AE%25E7%258F%25BE%25E5%259C%25A8%25E5%259C%25B0%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_34:%25E3%2582%25B6%25E3%2582%25B6%2Cx_220%2Cy_108/bo_3px_solid_rgb:d6e3ed%2Cg_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzlkNTRlMGJjMjguanBlZw==%2Cr_20%2Cw_90%2Cx_92%2Cy_102/co_rgb:6e7b85%2Cg_south_west%2Cl_text:notosansjp-medium.otf_30:ROUTE06%2520Tech%2520Blog%2Cx_220%2Cy_160/bo_4px_solid_white%2Cg_south_west%2Ch_50%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzMyMDY5ZWMwZTUuanBlZw==%2Cr_max%2Cw_50%2Cx_139%2Cy_84/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE" /&gt;&lt;br/&gt;2026年もたくさんのツールを試しました。AI コーディングのワークフローも作っては捨ての繰り返しでした。移り変わりが目まぐるしくて陳腐化も早いのですが、魚拓のつもりで2026年末の自分の AI コーディング環境を残しておきます。 ターミナルは Rex Rex は tmux のようにサーバー上にセッションを残しておける機能をア...</description>
+      <pubDate>Thu, 24 Dec 2026 10:07:04 +0000</pubDate>
+      <comments>https://b.hatena.ne.jp/entry/s/zenn.dev/route06/articles/ada3490bde22a4</comments>
+    </item>
     <item>
       <title>1日7時間の質疑は「人間の集中力の限界を超える」　自民が首相の国会出席を減らす「改革」提言：東京新聞デジタル</title>
       <link>https://www.tokyo-np.co.jp/article/537271</link>
@@ -20,10 +34,11 @@
       <comments>https://b.hatena.ne.jp/entry/s/togetter.com/li/2788864</comments>
     </item>
     <item>
-      <title>iPhone「古いiOSでは広告表示だけで感染する」恐れあり、その手法を整理する</title>
-      <link>https://k-tai.watch.impress.co.jp/docs/news/2167704.html</link>
-      <pubDate>Thu, 24 Dec 2026 07:45:23 +0000</pubDate>
-      <comments>https://b.hatena.ne.jp/entry/s/k-tai.watch.impress.co.jp/docs/news/2167704.html</comments>
+      <title>AIによってやる気をなくしてしまったエンジニアの生き残り戦略</title>
+      <link>https://tubone-project24.xyz/2026/12/23/back-from-parental-leave-ai-coding/</link>
+      <description>&lt;img src="https://tubone-project24.xyz/og/2026/12/23/back-from-parental-leave-ai-coding.png" /&gt;&lt;br/&gt;なんだかな。 #Table of Contents 育休を半年取りました、その後 今思えばバイブコーディング…だった？ 戻ったら誰も手でコードを書いてなかった モデルもヤバいことになってた 仕様を読むのがめちゃくちゃしんどい チーム開発だから仕方ない…？ 仕様駆動開発と向き合う 読みやすさも気になりだした これって面白いのか...</description>
+      <pubDate>Thu, 24 Dec 2026 11:09:55 +0000</pubDate>
+      <comments>https://b.hatena.ne.jp/entry/s/tubone-project24.xyz/2026/12/23/back-from-parental-leave-ai-coding/</comments>
     </item>
   </channel>
 </rss>
