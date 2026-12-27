@@ -4,7 +4,21 @@
     <title>はてなブックマーク - 人気エントリー - 総合</title>
     <link>https://b.hatena.ne.jp/hotentry/all</link>
     <description>最近の人気エントリー</description>
-    <lastBuildDate>Sun, 27 Dec 2026 00:33:08 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 01:33:09 +0000</lastBuildDate>
+    <item>
+      <title>さよならローカルCLI、Claude Projectsへようこそ</title>
+      <link>https://zenn.dev/karamage/articles/0ef44d8437e7b7</link>
+      <description>&lt;img src="https://res.cloudinary.com/zenn/image/upload/s--dPXIzhO0--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E3%2581%2595%25E3%2582%2588%25E3%2581%25AA%25E3%2582%2589%25E3%2583%25AD%25E3%2583%25BC%25E3%2582%25AB%25E3%2583%25ABCLI%25E3%2580%2581Claude%2520Projects%25E3%2581%25B8%25E3%2582%2588%25E3%2581%2586%25E3%2581%2593%25E3%2581%259D%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:karamage%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzc0NTAwMmJiMzQuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE" /&gt;&lt;br/&gt;Boris氏の現在の開発スタイルが話題 ターミナルでCLIでClaude Codeに指示出すのやめたよ 普段ターミナルでclaudeをCLIで叩いている人ほど「んっ！？」となる 1/ 自分の仕事の95%はProjectsで完結していて、残りの5%はSlackでのメンションにあたるTagだ。 ローカルCLIで複数タブを開く運用も、複数worktreeを並べるやり方...</description>
+      <pubDate>Sat, 26 Dec 2026 10:29:39 +0000</pubDate>
+      <comments>https://b.hatena.ne.jp/entry/s/zenn.dev/karamage/articles/0ef44d8437e7b7</comments>
+    </item>
+    <item>
+      <title>習慣化おたくが2026年に取り入れてよかった9の習慣｜ゆい（庄子ゆい）</title>
+      <link>https://note.com/yuitabi1990/n/nb84684963009</link>
+      <description>&lt;img src="https://assets.st-note.com/production/uploads/images/355817308/rectangle_large_type_2_5c0a5ecf9ee6899650a9a1ebb4d99c6b.jpg?fit=bounds&amp;amp;quality=85&amp;amp;width=1280" /&gt;&lt;br/&gt;隠していたわけではないのだが、私は年季の入った習慣化おたくだ。自分の意志のよわさには高校生のころから気づいており、さまざまな習慣化の方法を試してきた。その成果の一例が、10年のジム通いと年間500冊ほどの読書である。 2026年は例年以上に習慣を見直した1年だった。仕事が盛り上がっていたうえに、本を書くとい...</description>
+      <pubDate>Sat, 26 Dec 2026 02:52:07 +0000</pubDate>
+      <comments>https://b.hatena.ne.jp/entry/s/note.com/yuitabi1990/n/nb84684963009</comments>
+    </item>
     <item>
       <title>ビル・ゲイツが警鐘「AIで仕事は永久に失われる」　リスキリングが無意味になる時代の生存戦略 | Forbes JAPAN 公式サイト（フォーブス ジャパン）</title>
       <link>https://forbesjapan.com/articles/detail/109990</link>
